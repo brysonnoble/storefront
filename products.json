@@ -1,0 +1,70 @@
+[
+  {
+    "name": "Carry-on backpack",
+    "categories": ["Bags", "Travel essentials"],
+    "store": "Example store",
+    "url": "",
+    "price": 120,
+    "added": "2026-12-20",
+    "featured": true,
+    "note": "Example item. Your one-line reason for recommending it goes here.",
+    "image": "",
+    "example": true
+  },
+  {
+    "name": "Packing cube set",
+    "categories": ["Bags", "Travel essentials"],
+    "store": "Example store",
+    "url": "",
+    "price": 25,
+    "added": "2026-12-18",
+    "note": "Example item. An item can sit in more than one category.",
+    "image": "",
+    "example": true
+  },
+  {
+    "name": "Action camera",
+    "categories": ["Filming"],
+    "store": "Example store",
+    "url": "",
+    "price": 350,
+    "added": "2026-12-15",
+    "featured": true,
+    "note": "Example item. Add a photo and it replaces the drawing above.",
+    "image": "",
+    "example": true
+  },
+  {
+    "name": "Pocket tripod",
+    "categories": ["Filming", "Travel essentials"],
+    "store": "Example store",
+    "url": "",
+    "price": 30,
+    "added": "2026-12-10",
+    "note": "Example item.",
+    "image": "",
+    "example": true
+  },
+  {
+    "name": "Universal travel adapter",
+    "categories": ["Tech", "Travel essentials"],
+    "store": "Example store",
+    "url": "",
+    "price": 22,
+    "added": "2026-12-08",
+    "note": "Example item.",
+    "image": "",
+    "example": true
+  },
+  {
+    "name": "Noise-cancelling headphones",
+    "categories": ["Tech"],
+    "store": "Example store",
+    "url": "",
+    "price": 250,
+    "added": "2026-12-05",
+    "note": "Example item.",
+    "image": "",
+    "example": true
+  }
+]

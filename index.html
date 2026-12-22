@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Bryson's storefront</title>
+<meta name="description" content="Travel gear, filming kit and other things Bryson uses, in one place.">
+<meta property="og:title" content="Bryson's storefront">
+<meta property="og:description" content="Travel gear, filming kit and other things Bryson uses, in one place.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#ffc62e">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M11 9V5h10v4' fill='none' stroke='%23211d18' stroke-width='3'/%3E%3Crect x='4' y='9' width='24' height='19' rx='4' fill='%23e8472b'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;800&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="intro">
+    <h1>Bryson's storefront</h1>
+    <p>Things I travel with, film with and unbox.</p>
+  </div>
+  <svg class="belt" viewBox="0 0 720 190" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
+    <!-- backpack -->
+    <path d="M62 62q0-26 28-26t28 26" fill="none" stroke="#12403f" stroke-width="7"/>
+    <path d="M38 160V98q0-44 52-44t52 44v62z" fill="#1f7a74"/>
+    <path d="M112 57q30 9 30 41v62h-22V98q0-28-8-41z" fill="#175f5b"/>
+    <rect x="54" y="106" width="60" height="42" rx="9" fill="#2b9a92"/>
+    <path d="M54 120h60" stroke="#12403f" stroke-width="4"/>
+    <!-- tall suitcase -->
+    <path d="M202 34V8h50v26" fill="none" stroke="#3a332b" stroke-width="7"/>
+    <rect x="176" y="32" width="102" height="126" rx="14" fill="#e8472b"/>
+    <path d="M256 32h8q14 0 14 14v98q0 14-14 14h-8z" fill="#bd341c"/>
+    <path d="M200 46v98M220 46v98M240 46v98" stroke="#ff7a5c" stroke-width="5" stroke-linecap="round"/>
+    <!-- parcel -->
+    <rect x="312" y="86" width="116" height="74" fill="#c98f55"/>
+    <path d="M404 86h24v74h-24z" fill="#ab7440"/>
+    <path d="M312 86l-16-22h62l12 22zM428 86l18-22h-58l-18 22z" fill="#e0ad76"/>
+    <path d="M356 86h20v30l-10-6-10 6z" fill="#f4dcb8"/>
+    <!-- duffel -->
+    <path d="M500 106q8-52 46-52t46 52" fill="none" stroke="#1d2a4a" stroke-width="8"/>
+    <rect x="466" y="92" width="162" height="68" rx="30" fill="#34508f"/>
+    <path d="M598 92q30 0 30 30v8q0 30-30 30z" fill="#263c6e"/>
+    <path d="M506 94v64M586 94v64" stroke="#f3ead9" stroke-width="7"/>
+    <!-- camera case -->
+    <path d="M664 112V98h32v14" fill="none" stroke="#3a332b" stroke-width="6"/>
+    <rect x="642" y="110" width="78" height="50" rx="7" fill="#f3ead9"/>
+    <circle cx="681" cy="135" r="15" fill="#3a332b"/><circle cx="681" cy="135" r="7" fill="#6fb8c4"/>
+    <!-- belt -->
+    <path d="M-900 160h2520v30H-900z" fill="#211d18"/>
+    <path d="M-900 164h2520" stroke="#5a5146" stroke-width="3" stroke-dasharray="54 6"/>
+  </svg>
+</header>
+
+<main>
+  <p class="disclosure">Links here are affiliate links. If you buy through one, I may earn a commission at no extra cost to you.<span id="amazon" hidden> As an Amazon Associate I earn from qualifying purchases.</span></p>
+  <p class="notice" id="examples" hidden>Items marked “Example” are placeholders and don't link anywhere yet.</p>
+
+  <div class="tools">
+    <input id="search" type="search" placeholder="Search" aria-label="Search items" autocomplete="off">
+    <label for="sort">Sort by
+      <select id="sort">
+        <option value="featured">Featured</option>
+        <option value="newest">Newest</option>
+        <option value="price-low">Price: low to high</option>
+        <option value="price-high">Price: high to low</option>
+        <option value="name">Name: A to Z</option>
+        <option value="name-desc">Name: Z to A</option>
+      </select>
+    </label>
+  </div>
+  <div class="filters" id="filters" role="group" aria-label="Filter by category"></div>
+  <p class="count" id="count" role="status"></p>
+  <ul class="grid" id="grid"></ul>
+  <div class="empty" id="empty" hidden>
+    <p id="empty-text"></p>
+    <button type="button" id="reset">Show everything</button>
+  </div>
+  <noscript><p>This page needs JavaScript to show the items.</p></noscript>
+</main>
+
+<footer><p>Prices are approximate and can change. The store's page has the current one.</p></footer>
+<script src="app.js"></script>
+</body>
+</html>
