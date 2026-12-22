@@ -1,70 +1,222 @@
 [
   {
-    "name": "Carry-on backpack",
-    "categories": ["Bags", "Travel essentials"],
-    "store": "Example store",
-    "url": "",
-    "price": 120,
-    "added": "2026-12-20",
-    "featured": true,
-    "note": "Example item. Your one-line reason for recommending it goes here.",
-    "image": "",
-    "example": true
+    "name": "K&F Concept camera rain cover",
+    "categories": [
+      "Camera gear",
+      "Rain gear"
+    ],
+    "store": "Amazon",
+    "url": "https://link.amazon/B05vm545T",
+    "added": "2026-12-22",
+    "note": "Waterproof cover for a camera and lens.",
+    "image": "images/rain-cover.svg"
   },
   {
-    "name": "Packing cube set",
-    "categories": ["Bags", "Travel essentials"],
-    "store": "Example store",
-    "url": "",
-    "price": 25,
-    "added": "2026-12-18",
-    "note": "Example item. An item can sit in more than one category.",
-    "image": "",
-    "example": true
+    "name": "K&F Concept 75-inch travel tripod",
+    "categories": [
+      "Camera gear"
+    ],
+    "store": "Amazon",
+    "url": "https://link.amazon/B01fWwfdt",
+    "added": "2026-12-22",
+    "note": "Lightweight tripod with a phone holder.",
+    "image": "images/tripod.svg"
   },
   {
-    "name": "Action camera",
-    "categories": ["Filming"],
-    "store": "Example store",
-    "url": "",
-    "price": 350,
-    "added": "2026-12-15",
-    "featured": true,
-    "note": "Example item. Add a photo and it replaces the drawing above.",
-    "image": "",
-    "example": true
+    "name": "TELESIN backpack strap mount",
+    "categories": [
+      "Camera gear"
+    ],
+    "store": "Amazon",
+    "url": "https://link.amazon/B0cQwBJtx",
+    "added": "2026-12-22",
+    "note": "Holds an action camera on your shoulder strap.",
+    "image": "images/action-cam.svg"
   },
   {
-    "name": "Pocket tripod",
-    "categories": ["Filming", "Travel essentials"],
-    "store": "Example store",
-    "url": "",
-    "price": 30,
-    "added": "2026-12-10",
-    "note": "Example item.",
-    "image": "",
-    "example": true
+    "name": "Volcom Circle web belt",
+    "categories": [
+      "Clothing"
+    ],
+    "store": "Amazon",
+    "url": "https://link.amazon/B09GRMfKs",
+    "added": "2026-12-22",
+    "note": "Men's web belt.",
+    "image": "images/belt.svg"
   },
   {
-    "name": "Universal travel adapter",
-    "categories": ["Tech", "Travel essentials"],
-    "store": "Example store",
-    "url": "",
-    "price": 22,
-    "added": "2026-12-08",
-    "note": "Example item.",
-    "image": "",
-    "example": true
+    "name": "NEEWER camera backpack clip",
+    "categories": [
+      "Camera gear"
+    ],
+    "store": "Amazon",
+    "url": "https://link.amazon/B0aXLNweB",
+    "added": "2026-12-22",
+    "note": "Quick-release clip for carrying a camera on a strap or belt.",
+    "image": "images/camera-clip.svg"
   },
   {
-    "name": "Noise-cancelling headphones",
-    "categories": ["Tech"],
-    "store": "Example store",
+    "name": "Arc'teryx Mantis 26 backpack",
+    "categories": [
+      "Hiking gear"
+    ],
+    "store": "Amazon",
+    "url": "https://link.amazon/B00Ajb1dI",
+    "added": "2026-12-22",
+    "note": "26-liter daypack.",
+    "image": "images/backpack.svg"
+  },
+  {
+    "name": "Alvada merino wool hiking socks",
+    "categories": [
+      "Clothing",
+      "Cold weather"
+    ],
+    "store": "Amazon",
+    "url": "https://link.amazon/B00Jrdo63",
+    "added": "2026-12-22",
+    "note": "Warm crew socks, three pairs.",
+    "image": "images/socks.svg"
+  },
+  {
+    "name": "Ice cleats for boots",
+    "categories": [
+      "Hiking gear",
+      "Cold weather"
+    ],
+    "store": "Amazon",
+    "url": "https://link.amazon/B07HYQ21S",
+    "added": "2026-12-22",
+    "note": "Slip-on traction with 19 stainless steel spikes.",
+    "image": "images/cleats.svg"
+  },
+  {
+    "name": "Merino.tech merino wool neck gaiter",
+    "categories": [
+      "Clothing",
+      "Cold weather"
+    ],
+    "store": "Amazon",
+    "url": "https://link.amazon/B02Xzxakg",
+    "added": "2026-12-22",
+    "note": "Neck warmer and face cover.",
+    "image": "images/gaiter.svg"
+  },
+  {
+    "name": "Black Diamond Storm 550 headlamp",
+    "categories": [
+      "Hiking gear",
+      "Climbing"
+    ],
+    "store": "Amazon",
+    "url": "https://link.amazon/B0aaOuY98",
+    "added": "2026-12-22",
+    "note": "Dimmable headlamp that charges by USB-C.",
+    "image": "images/headlamp.svg"
+  },
+  {
+    "name": "Patagonia Torrentshell 3L jacket, men's",
+    "categories": [
+      "Clothing",
+      "Rain gear"
+    ],
+    "store": "REI",
     "url": "",
-    "price": 250,
-    "added": "2026-12-05",
-    "note": "Example item.",
-    "image": "",
-    "example": true
+    "added": "2026-12-22",
+    "note": "Rain jacket.",
+    "image": "images/jacket.svg"
+  },
+  {
+    "name": "Helly Hansen Daybreaker half-zip fleece, men's",
+    "categories": [
+      "Clothing",
+      "Cold weather"
+    ],
+    "store": "Amazon",
+    "url": "https://link.amazon/B03pgBwi9",
+    "added": "2026-12-22",
+    "note": "Half-zip fleece.",
+    "image": "images/fleece.svg"
+  },
+  {
+    "name": "Patagonia Torrentshell 3L rain pants, men's",
+    "categories": [
+      "Clothing",
+      "Rain gear"
+    ],
+    "store": "REI",
+    "url": "",
+    "added": "2026-12-22",
+    "note": "Rain pants.",
+    "image": "images/rain-pants.svg"
+  },
+  {
+    "name": "Helly Hansen LIFA Merino midweight crew, men's",
+    "categories": [
+      "Clothing",
+      "Cold weather"
+    ],
+    "store": "Amazon",
+    "url": "https://link.amazon/B0a3ETJWQ",
+    "added": "2026-12-22",
+    "note": "Base layer top.",
+    "image": "images/base-top.svg"
+  },
+  {
+    "name": "Helly Hansen LIFA Merino midweight pants, men's",
+    "categories": [
+      "Clothing",
+      "Cold weather"
+    ],
+    "store": "Amazon",
+    "url": "https://link.amazon/B03oJf9XU",
+    "added": "2026-12-22",
+    "note": "Base layer bottoms.",
+    "image": "images/base-pants.svg"
+  },
+  {
+    "name": "HART Outdoor day hike first-aid kit",
+    "categories": [
+      "Hiking gear"
+    ],
+    "store": "REI",
+    "url": "",
+    "added": "2026-12-22",
+    "note": "First-aid kit for day hikes.",
+    "image": "images/first-aid.svg"
+  },
+  {
+    "name": "Black Diamond Half Dome helmet",
+    "categories": [
+      "Climbing"
+    ],
+    "store": "Amazon",
+    "url": "https://link.amazon/B0j5GA1Pg",
+    "added": "2026-12-22",
+    "note": "Climbing helmet.",
+    "image": "images/helmet.svg"
+  },
+  {
+    "name": "REI Co-op Trailmade trekking poles",
+    "categories": [
+      "Hiking gear"
+    ],
+    "store": "REI",
+    "url": "",
+    "added": "2026-12-22",
+    "note": "Sold as a pair.",
+    "image": "images/poles.svg"
+  },
+  {
+    "name": "PETZL Summit Evo ice axe",
+    "categories": [
+      "Climbing",
+      "Cold weather"
+    ],
+    "store": "REI",
+    "url": "",
+    "added": "2026-12-22",
+    "note": "Ice axe for mountaineering.",
+    "image": "images/ice-axe.svg"
   }
 ]

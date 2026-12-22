@@ -31,7 +31,7 @@ function webUrl(value) {
     return /^https?:$/.test(url.protocol) ? url : null;
   } catch { return null; }
 }
-const isAmazon = url => !!url && /(^|\.)(amazon\.[a-z.]+|amzn\.to|a\.co)$/.test(url.hostname);
+const isAmazon = url => !!url && /(^|\.)(amazon\.[a-z.]+|link\.amazon|amzn\.to|a\.co)$/.test(url.hostname);
 
 function placeholder() {
   const box = document.createElement('div');
@@ -54,7 +54,7 @@ function card(p) {
   const tint = categories.indexOf(p.categories[0]);
   if (tint >= 0) pic.style.setProperty('--tint', TINTS[tint % TINTS.length]);
   if (p.image) {
-    const img = el('img', { src: p.image, alt: '', loading: 'lazy' });
+    const img = el('img', { src: p.image, className: p.image.endsWith('.svg') ? 'drawing' : '', alt: '', loading: 'lazy' });
     img.onerror = () => img.replaceWith(placeholder());
     pic.append(img);
   } else pic.append(placeholder());
@@ -122,14 +122,20 @@ async function start() {
   $('filters').append(filterButton('All', '', items.length),
     ...categories.map(c => filterButton(c, c, items.filter(p => p.categories.includes(c)).length)));
   $('amazon').hidden = !items.some(p => isAmazon(webUrl(p.url)));
+  $('price-note').hidden = !items.some(p => hasPrice(p) && !isAmazon(webUrl(p.url)));
   $('examples').hidden = !items.some(p => p.example);
+
+  // Price sorting only makes sense once some items have prices.
+  if (!items.some(hasPrice)) {
+    for (const option of [...$('sort').options]) if (option.value.startsWith('price')) option.remove();
+  }
 
   const params = new URLSearchParams(location.search);
   for (const wanted of params.getAll('category')) {
     const match = categories.find(c => c.toLowerCase() === wanted.toLowerCase());
     if (match) state.cats.add(match);
   }
-  if (Object.hasOwn(SORTS, params.get('sort') || '')) state.sort = params.get('sort');
+  if ([...$('sort').options].some(o => o.value === params.get('sort'))) state.sort = params.get('sort');
   state.q = params.get('q') || '';
   $('sort').value = state.sort;
   $('search').value = state.q;

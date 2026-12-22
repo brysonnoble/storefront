@@ -12,7 +12,7 @@ Edit [`products.json`](products.json). The site updates a minute or two after yo
 | `url` | Your affiliate link. Without one, the card says "Link coming soon" |
 | `categories` | List of categories. New ones become filter buttons on their own |
 | `store` | Shown on the button, as in "View at Amazon" |
-| `price` | A number, used for display and price sorting. Leave it out to show no price; those items sort last. Amazon links show "See price on Amazon" instead, because [Amazon's policy](https://affiliate-program.amazon.com/help/operating/policies) doesn't allow hand-typed prices; the number is still used for sorting |
+| `price` | A number, used for display and price sorting. Leave it out to show no price; those items sort last, and the price sorts are hidden until at least one item has a price. Amazon links show "See price on Amazon" instead, because [Amazon's policy](https://affiliate-program.amazon.com/help/operating/policies) doesn't allow hand-typed prices; the number is still used for sorting |
 | `added` | `YYYY-MM-DD`, used for Newest |
 | `featured` | `true` puts it at the top of the Featured order |
 | `note` | One line on why you like it |

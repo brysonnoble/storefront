@@ -50,3 +50,4 @@ button { cursor: pointer; }
 .buy span { border: 1.5px dashed var(--line); color: var(--soft); }
 .empty { padding: 32px 0; }
 footer { padding-block: 20px 36px; font-size: 14px; color: var(--soft); }
+.pic img.drawing { width: 62%; height: 62%; background: none; }
