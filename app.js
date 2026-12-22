@@ -63,7 +63,7 @@ function card(p) {
   const buy = el('div', { className: 'buy' });
   if (url) {
     buy.append(el('a', { href: url.href, target: '_blank', rel: 'sponsored noopener' },
-      p.store ? `View at ${p.store}` : 'View item', el('small', { textContent: '(paid link)' })));
+      p.store ? `View at ${p.store}` : 'View item'));
   } else buy.append(el('span', { textContent: 'Link coming soon' }));
 
   return el('li', { className: 'item' }, pic,
