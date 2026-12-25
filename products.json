@@ -5,22 +5,67 @@
       "Camera gear",
       "Rain gear"
     ],
-    "store": "Amazon",
-    "url": "https://link.amazon/B05vm545T",
     "added": "2026-12-22",
     "note": "Waterproof cover for a camera and lens.",
-    "image": "images/rain-cover.svg"
+    "image": "images/rain-cover.svg",
+    "links": [
+      {
+        "store": "TikTok Shop",
+        "url": "https://www.tiktok.com/t/ZT9aEVugdyX1N-5cgTU/",
+        "expires": "2027-04-02"
+      },
+      {
+        "store": "Amazon",
+        "url": "https://link.amazon/B05vm545T"
+      }
+    ]
   },
   {
     "name": "K&F Concept 75-inch travel tripod",
     "categories": [
       "Camera gear"
     ],
-    "store": "Amazon",
-    "url": "https://link.amazon/B01fWwfdt",
     "added": "2026-12-22",
     "note": "Lightweight tripod with a phone holder.",
-    "image": "images/tripod.svg"
+    "image": "images/tripod.svg",
+    "links": [
+      {
+        "store": "Amazon",
+        "url": "https://link.amazon/B01fWwfdt"
+      }
+    ],
+    "colors": [
+      {
+        "name": "Black",
+        "links": [
+          {
+            "store": "TikTok Shop",
+            "url": "https://www.tiktok.com/t/ZT9aE4Tre1VJU-iyXNj/",
+            "expires": "2027-04-02"
+          }
+        ]
+      },
+      {
+        "name": "Grey",
+        "links": [
+          {
+            "store": "TikTok Shop",
+            "url": "https://www.tiktok.com/t/ZT9aEVBsUTb7Q-qq37h/",
+            "expires": "2027-04-02"
+          }
+        ]
+      },
+      {
+        "name": "Brown",
+        "links": [
+          {
+            "store": "TikTok Shop",
+            "url": "https://www.tiktok.com/t/ZP9aEVQM6N1vS-T5qhD/",
+            "expires": "2027-04-02"
+          }
+        ]
+      }
+    ]
   },
   {
     "name": "TELESIN backpack strap mount",
@@ -49,11 +94,20 @@
     "categories": [
       "Camera gear"
     ],
-    "store": "Amazon",
-    "url": "https://link.amazon/B0aXLNweB",
     "added": "2026-12-22",
     "note": "Quick-release clip for carrying a camera on a strap or belt.",
-    "image": "images/camera-clip.svg"
+    "image": "images/camera-clip.svg",
+    "links": [
+      {
+        "store": "TikTok Shop",
+        "url": "https://www.tiktok.com/t/ZP9aEV4UTBCtb-4HRSJ/",
+        "expires": "2027-04-02"
+      },
+      {
+        "store": "Amazon",
+        "url": "https://link.amazon/B0aXLNweB"
+      }
+    ]
   },
   {
     "name": "Arc'teryx Mantis 26 backpack",
@@ -72,11 +126,20 @@
       "Clothing",
       "Cold weather"
     ],
-    "store": "Amazon",
-    "url": "https://link.amazon/B00Jrdo63",
     "added": "2026-12-22",
     "note": "Warm crew socks, three pairs.",
-    "image": "images/socks.svg"
+    "image": "images/socks.svg",
+    "links": [
+      {
+        "store": "TikTok Shop",
+        "url": "https://www.tiktok.com/t/ZP9aEVVSpfJ42-mwhAP/",
+        "expires": "2027-04-02"
+      },
+      {
+        "store": "Amazon",
+        "url": "https://link.amazon/B00Jrdo63"
+      }
+    ]
   },
   {
     "name": "Ice cleats for boots",
