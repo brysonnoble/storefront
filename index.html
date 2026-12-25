@@ -8,10 +8,10 @@
 <meta property="og:title" content="Bryson's storefront">
 <meta property="og:description" content="Hiking, cold-weather and camera gear, in one place.">
 <meta property="og:type" content="website">
-<meta name="theme-color" content="#ffc62e">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M11 9V5h10v4' fill='none' stroke='%23211d18' stroke-width='3'/%3E%3Crect x='4' y='9' width='24' height='19' rx='4' fill='%23e8472b'/%3E%3C/svg%3E">
+<meta name="theme-color" content="#16305a">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2316305a'/%3E%3Cpath d='M3 27L16 6l13 21z' fill='%237f9acb'/%3E%3Cpath d='M16 6l5.500 9-3.500-1-2 3-2-3-3.500 1z' fill='%23fff'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;800&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=National+Park:wght@600;800&family=Overpass:wght@400;600;800&display=swap">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -20,35 +20,50 @@
     <h1>Bryson's storefront</h1>
     <p>Hiking, cold-weather and camera gear.</p>
   </div>
-  <svg class="belt" viewBox="0 0 720 190" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
-    <!-- backpack -->
-    <path d="M62 62q0-26 28-26t28 26" fill="none" stroke="#12403f" stroke-width="7"/>
-    <path d="M38 160V98q0-44 52-44t52 44v62z" fill="#1f7a74"/>
-    <path d="M112 57q30 9 30 41v62h-22V98q0-28-8-41z" fill="#175f5b"/>
-    <rect x="54" y="106" width="60" height="42" rx="9" fill="#2b9a92"/>
-    <path d="M54 120h60" stroke="#12403f" stroke-width="4"/>
-    <!-- tall suitcase -->
-    <path d="M202 34V8h50v26" fill="none" stroke="#3a332b" stroke-width="7"/>
-    <rect x="176" y="32" width="102" height="126" rx="14" fill="#e8472b"/>
-    <path d="M256 32h8q14 0 14 14v98q0 14-14 14h-8z" fill="#bd341c"/>
-    <path d="M200 46v98M220 46v98M240 46v98" stroke="#ff7a5c" stroke-width="5" stroke-linecap="round"/>
-    <!-- parcel -->
-    <rect x="312" y="86" width="116" height="74" fill="#c98f55"/>
-    <path d="M404 86h24v74h-24z" fill="#ab7440"/>
-    <path d="M312 86l-16-22h62l12 22zM428 86l18-22h-58l-18 22z" fill="#e0ad76"/>
-    <path d="M356 86h20v30l-10-6-10 6z" fill="#f4dcb8"/>
-    <!-- duffel -->
-    <path d="M500 106q8-52 46-52t46 52" fill="none" stroke="#1d2a4a" stroke-width="8"/>
-    <rect x="466" y="92" width="162" height="68" rx="30" fill="#34508f"/>
-    <path d="M598 92q30 0 30 30v8q0 30-30 30z" fill="#263c6e"/>
-    <path d="M506 94v64M586 94v64" stroke="#f3ead9" stroke-width="7"/>
-    <!-- camera case -->
-    <path d="M664 112V98h32v14" fill="none" stroke="#3a332b" stroke-width="6"/>
-    <rect x="642" y="110" width="78" height="50" rx="7" fill="#f3ead9"/>
-    <circle cx="681" cy="135" r="15" fill="#3a332b"/><circle cx="681" cy="135" r="7" fill="#6fb8c4"/>
-    <!-- belt -->
-    <path d="M-900 160h2520v30H-900z" fill="#211d18"/>
-    <path d="M-900 164h2520" stroke="#5a5146" stroke-width="3" stroke-dasharray="54 6"/>
+  <svg class="scene" viewBox="0 0 1200 420" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+    <defs>
+      <linearGradient id="sky" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="0" y2="420"><stop offset="0" stop-color="#16305a"/><stop offset=".34" stop-color="#365189"/><stop offset=".52" stop-color="#9a83a8"/><stop offset=".7" stop-color="#f0a585"/><stop offset="1" stop-color="#ffd9a8"/></linearGradient>
+      <linearGradient id="lit" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffd3b0"/><stop offset="1" stop-color="#f3a98c"/></linearGradient>
+      <linearGradient id="shade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#52699d"/><stop offset="1" stop-color="#7f86ad"/></linearGradient>
+    </defs>
+    <path d="M-600-400h2400v820H-600z" fill="url(#sky)"/>
+    <!-- far range -->
+    <path d="M-600 330L-420 262l90 40 130-72 110 58 90-44 120 62 110-70 80 40 120-66 130 74 110-58 120 62 100-66 140 80 90-46 130 60 110-52 140 66v160H-600z" fill="#c08fa0" opacity=".75"/>
+    <!-- side peaks -->
+    <path d="M60 420l170-172 34 24 40-34 176 182z" fill="#8a83a8"/><path d="M230 248l34 24 40-34-24 62 30 40-70-20-40 34 20-62z" fill="#f2b89f"/>
+    <path d="M820 420l158-196 40 34 46-26 196 188z" fill="#8a83a8"/><path d="M978 224l40 34 46-26-30 60 24 48-62-26-50 40 26-70z" fill="#f2b89f"/>
+    <!-- main peak: sunlit left face, shaded right face -->
+    <path d="M400 420L560 262l28 6 92-120 118 128 26-4 150 148z" fill="url(#shade)"/>
+    <path d="M400 420L560 262l28 6 92-120 14 52-22 46 26 48-30 50 18 76z" fill="url(#lit)"/>
+    <path d="M588 268l40-26 8 30 32-22-18 44 24 20-46 12-20 36-14-46-40 14z" fill="#d98a78" opacity=".55"/>
+    <path d="M694 200l32 34 6 40 34 20-10 34 40 30-60-14-32-50z" fill="#3f568a" opacity=".7"/>
+    <!-- climbing ridge -->
+    <path d="M-600 420V400L60 398l180-26 420-110 34 14 60-8 70 40 90 18 120 44 960 30v60z" fill="#e9eef7"/>
+    <path d="M660 262l34 14 60-8 70 40 90 18 120 44 960 30v20H700l-24-70z" fill="#a9b8d6"/>
+    <path d="M455 294Q497.5 297 540 271Q582.5 274 625 249" fill="none" stroke="#e8552d" stroke-width="1.800"/>
+    <g transform="translate(455 315.7) scale(1.0)">
+      <path d="M-1-15l-6 8 1 8M1-15l7 6-1 7" fill="none" stroke="#10203c" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M-4-32q5-3 9 0l1 18h-9z" fill="#e8552d"/>
+      <path d="M-5-32q-8 0-8 7v9h9z" fill="#10203c"/>
+      <circle cx="4" cy="-38" r="4.6" fill="#10203c"/><path d="M-1-39a5.2 5.2 0 0 1 10.400 0z" fill="#ffc94d"/>
+      <path d="M4-28l9 6" stroke="#e8552d" stroke-width="4" stroke-linecap="round"/>
+      <path d="M13-28v26M9-28h9" stroke="#10203c" stroke-width="2" stroke-linecap="round"/>
+    </g><g transform="translate(540 293.4) scale(1.0)">
+      <path d="M-1-15l-6 8 1 8M1-15l7 6-1 7" fill="none" stroke="#10203c" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M-4-32q5-3 9 0l1 18h-9z" fill="#e8552d"/>
+      <path d="M-5-32q-8 0-8 7v9h9z" fill="#10203c"/>
+      <circle cx="4" cy="-38" r="4.6" fill="#10203c"/><path d="M-1-39a5.2 5.2 0 0 1 10.400 0z" fill="#ffc94d"/>
+      <path d="M4-28l9 6" stroke="#e8552d" stroke-width="4" stroke-linecap="round"/>
+      <path d="M13-28v26M9-28h9" stroke="#10203c" stroke-width="2" stroke-linecap="round"/>
+    </g><g transform="translate(625 271.1) scale(1.0)">
+      <path d="M-1-15l-6 8 1 8M1-15l7 6-1 7" fill="none" stroke="#10203c" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M-4-32q5-3 9 0l1 18h-9z" fill="#e8552d"/>
+      <path d="M-5-32q-8 0-8 7v9h9z" fill="#10203c"/>
+      <circle cx="4" cy="-38" r="4.6" fill="#10203c"/><path d="M-1-39a5.2 5.2 0 0 1 10.400 0z" fill="#ffc94d"/>
+      <path d="M4-28l9 6" stroke="#e8552d" stroke-width="4" stroke-linecap="round"/>
+      <path d="M13-28v26M9-28h9" stroke="#10203c" stroke-width="2" stroke-linecap="round"/>
+    </g>
+    <path class="snow" d="M-600 424V402q500-26 900-6t700-8 800 10v26z"/>
   </svg>
 </header>
 
@@ -79,6 +94,7 @@
   <noscript><p>This page needs JavaScript to show the items.</p></noscript>
 </main>
 
+<svg class="ridge" viewBox="0 0 1200 90" preserveAspectRatio="none" aria-hidden="true"><path d="M0 90V62l90-30 60 22 110-46 90 44 80-20 120 38 100-54 110 50 90-26 120 34 90-40 140 44v28z"/></svg>
 <footer><p id="price-note" hidden>Prices are approximate and can change. The store's page has the current one.</p></footer>
 <script src="app.js"></script>
 </body>

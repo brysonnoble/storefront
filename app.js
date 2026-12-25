@@ -1,6 +1,6 @@
 // Items come from products.json. See README.md for the fields.
 const $ = id => document.getElementById(id);
-const TINTS = ['#ffe08a', '#a9dcd6', '#f7b5a4', '#b9c9ee', '#e6c9a5', '#cfe3a8'];
+const TINTS = ['#ffd9a8', '#b7d3ea', '#f6bfa8', '#c9d4ee', '#cfdcc0', '#bfe0df'];
 const SORTS = {
   featured: (a, b) => !!b.featured - !!a.featured || SORTS.newest(a, b),
   newest: (a, b) => (b.added || '').localeCompare(a.added || ''),
