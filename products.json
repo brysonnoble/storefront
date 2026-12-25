@@ -294,27 +294,35 @@
     "image": "images/ice-axe.svg"
   },
   {
-    "name": "Injinji Liner Crew wool toe socks",
+    "name": "Injinji Liner Crew toe socks",
     "categories": [
       "Clothing",
       "Cold weather"
     ],
-    "store": "Amazon",
-    "url": "https://link.amazon/B0hof6qdM",
     "added": "2026-12-24",
-    "note": "Thin merino toe socks to wear under a thicker pair.",
-    "image": "images/toe-socks.svg"
-  },
-  {
-    "name": "Injinji Liner Crew toe socks, men's",
-    "categories": [
-      "Clothing"
-    ],
-    "store": "Amazon",
-    "url": "https://link.amazon/B02uUf3wU",
-    "added": "2026-12-24",
-    "note": "The non-wool version of the thin toe sock liner.",
-    "image": "images/toe-socks.svg"
+    "note": "Thin toe socks to wear under a thicker pair. The slate pair is wool.",
+    "image": "images/toe-socks.svg",
+    "links": [],
+    "colors": [
+      {
+        "name": "Slate",
+        "links": [
+          {
+            "store": "Amazon",
+            "url": "https://link.amazon/B0hof6qdM"
+          }
+        ]
+      },
+      {
+        "name": "Gray",
+        "links": [
+          {
+            "store": "Amazon",
+            "url": "https://link.amazon/B02uUf3wU"
+          }
+        ]
+      }
+    ]
   },
   {
     "name": "REI Co-op Sahara Shade Hoodie, men's",

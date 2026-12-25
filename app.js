@@ -43,6 +43,7 @@ function linksFor(p, color) {
   const own = color && color.links ? linksOf(color) : [];
   return [...own, ...linksOf(p).filter(link => !own.some(o => o.store === link.store))];
 }
+const allLinks = p => [...linksOf(p), ...(p.colors || []).flatMap(c => c.links ? linksOf(c) : [])];
 const onAmazon = links => links.some(link => isAmazon(link.url));
 const isAmazon = url => !!url && /(^|\.)(amazon\.[a-z.]+|link\.amazon|amzn\.to|a\.co)$/.test(url.hostname);
 
@@ -83,7 +84,7 @@ function colorLine(colors, showLinks) {
 }
 
 function card(p) {
-  const links = linksOf(p);
+  const links = allLinks(p);
   const pic = el('div', { className: 'pic' });
   const tint = categories.indexOf(p.categories[0]);
   if (tint >= 0) pic.style.setProperty('--tint', TINTS[tint % TINTS.length]);
@@ -117,7 +118,7 @@ function render() {
   const words = state.q.toLowerCase().split(/\s+/).filter(Boolean);
   const shown = items.filter(p =>
     (!state.cats.size || p.categories.some(c => state.cats.has(c))) &&
-    words.every(w => [p.name, p.note, p.store, ...(p.links || []).map(l => l.store), ...p.categories].join(' ').toLowerCase().includes(w))
+    words.every(w => [p.name, p.note, p.store, ...allLinks(p).map(l => l.store), ...p.categories].join(' ').toLowerCase().includes(w))
   ).sort(SORTS[state.sort]);
 
   $('grid').replaceChildren(...shown.map(card));
@@ -161,8 +162,8 @@ async function start() {
   categories = [...new Set(items.flatMap(p => p.categories))].sort((a, b) => a.localeCompare(b));
   $('filters').append(filterButton('All', '', items.length),
     ...categories.map(c => filterButton(c, c, items.filter(p => p.categories.includes(c)).length)));
-  $('amazon').hidden = !items.some(p => onAmazon(linksOf(p)));
-  $('price-note').hidden = !items.some(p => hasPrice(p) && !onAmazon(linksOf(p)));
+  $('amazon').hidden = !items.some(p => onAmazon(allLinks(p)));
+  $('price-note').hidden = !items.some(p => hasPrice(p) && !onAmazon(allLinks(p)));
   $('examples').hidden = !items.some(p => p.example);
 
   // Price sorting only makes sense once some items have prices.
