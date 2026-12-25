@@ -10,6 +10,8 @@ Edit [`products.json`](products.json). The site updates a minute or two after yo
 | --- | --- |
 | `name` | Item name (required) |
 | `url` | Your affiliate link. Without one, the card says "Link coming soon" |
+| `links` | Use instead of `url` when an item is sold in more than one place: a list like `[{"store": "TikTok Shop", "url": "…"}, {"store": "Amazon", "url": "…"}]`. The first one gets the main button. Add `"expires": "YYYY-MM-DD"` to hide a link after that day; TikTok Shop links stop earning after 100 days |
+| `colors` | A list of color names. A color sold as its own listing can be `{"name": "Grey", "links": [ … ]}`, which turns the colors into buttons |
 | `categories` | List of categories. New ones become filter buttons on their own |
 | `store` | Shown on the button, as in "View at Amazon" |
 | `price` | A number, used for display and price sorting. Leave it out to show no price; those items sort last, and the price sorts are hidden until at least one item has a price. Amazon links show "See price on Amazon" instead, because [Amazon's policy](https://affiliate-program.amazon.com/help/operating/policies) doesn't allow hand-typed prices; the number is still used for sorting |

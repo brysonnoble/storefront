@@ -42,10 +42,15 @@ button { cursor: pointer; }
 .item h2 { margin: 12px 0 2px; font-size: 17px; line-height: 1.25; font-weight: 800; overflow-wrap: anywhere; }
 .item p { margin: 0 0 4px; font-size: 14px; color: var(--soft); overflow-wrap: anywhere; }
 .item .price { font-size: 16px; font-weight: 600; color: var(--ink); }
+.colors { display: flex; flex-wrap: wrap; gap: 6px; margin: 4px 0; }
+.colors button { padding: 0 12px; font-size: 14px; }
+.colors button[aria-pressed=true] { border-color: var(--ink); box-shadow: inset 0 0 0 1px var(--ink); font-weight: 600; }
 .buy { margin-top: auto; }
 .buy a, .buy span { display: flex; flex-wrap: wrap; column-gap: 5px; align-items: center; justify-content: center; text-align: center; min-height: 46px; margin-top: 8px; padding: 7px 10px; border-radius: 8px; font-size: 15px; line-height: 1.2; font-weight: 600; }
 .buy a { background: var(--ink); color: var(--bg); text-decoration: none; }
 .buy a:hover { background: var(--red); }
+.buy a + a { background: none; color: var(--ink); border: 1.5px solid var(--line); }
+.buy a + a:hover { border-color: var(--red); color: var(--red); }
 .buy span { border: 1.5px dashed var(--line); color: var(--soft); }
 .empty { padding: 32px 0; }
 footer { padding-block: 20px 36px; font-size: 14px; color: var(--soft); }

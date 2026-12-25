@@ -31,6 +31,19 @@ function webUrl(value) {
     return /^https?:$/.test(url.protocol) ? url : null;
   } catch { return null; }
 }
+// Working links, best placement first, from a "links" list or a single "url".
+// A link with an "expires" date (YYYY-MM-DD) disappears after that day.
+const today = new Date().toLocaleDateString('en-CA');
+const linksOf = p => (p.links || [{ store: p.store, url: p.url }])
+  .filter(link => !link.expires || link.expires >= today)
+  .map(link => ({ store: link.store, url: webUrl(link.url) }))
+  .filter(link => link.url);
+// A color's own links go first, then the item's links for any other store.
+function linksFor(p, color) {
+  const own = color && color.links ? linksOf(color) : [];
+  return [...own, ...linksOf(p).filter(link => !own.some(o => o.store === link.store))];
+}
+const onAmazon = links => links.some(link => isAmazon(link.url));
 const isAmazon = url => !!url && /(^|\.)(amazon\.[a-z.]+|link\.amazon|amzn\.to|a\.co)$/.test(url.hostname);
 
 function placeholder() {
@@ -41,15 +54,36 @@ function placeholder() {
 
 // Amazon's affiliate policy doesn't allow hand-typed prices next to its links,
 // so for those the price is used for sorting only.
-function priceLine(p, url) {
+function priceLine(p, links) {
   if (!hasPrice(p)) return null;
   const digits = p.price % 1 ? 2 : 0;
   const amount = p.price.toLocaleString('en-US', { minimumFractionDigits: digits, maximumFractionDigits: digits });
-  return el('p', { className: 'price', textContent: isAmazon(url) ? 'See price on Amazon' : `About $${amount}` });
+  return el('p', { className: 'price', textContent: onAmazon(links) ? 'See price on Amazon' : `About $${amount}` });
+}
+
+// Colors are buttons when they lead to different listings, and plain text when they don't.
+function colorLine(colors, showLinks) {
+  if (!colors.length) return null;
+  if (!colors.some(c => c.links && linksOf(c).length)) {
+    return el('p', { textContent: `Colors: ${colors.map(c => c.name).join(', ')}` });
+  }
+  const row = el('div', { className: 'colors' });
+  row.setAttribute('role', 'group');
+  row.setAttribute('aria-label', 'Color');
+  row.append(...colors.map((c, i) => {
+    const b = el('button', { type: 'button', textContent: c.name });
+    b.setAttribute('aria-pressed', i === 0);
+    b.onclick = () => {
+      for (const other of row.children) other.setAttribute('aria-pressed', other === b);
+      showLinks(c);
+    };
+    return b;
+  }));
+  return row;
 }
 
 function card(p) {
-  const url = webUrl(p.url);
+  const links = linksOf(p);
   const pic = el('div', { className: 'pic' });
   const tint = categories.indexOf(p.categories[0]);
   if (tint >= 0) pic.style.setProperty('--tint', TINTS[tint % TINTS.length]);
@@ -61,15 +95,21 @@ function card(p) {
   if (p.example) pic.append(el('span', { className: 'tag', textContent: 'Example' }));
 
   const buy = el('div', { className: 'buy' });
-  if (url) {
-    buy.append(el('a', { href: url.href, target: '_blank', rel: 'sponsored noopener' },
-      p.store ? `View at ${p.store}` : 'View item'));
-  } else buy.append(el('span', { textContent: 'Link coming soon' }));
+  const showLinks = color => {
+    const shown = linksFor(p, color);
+    buy.replaceChildren(...(shown.length
+      ? shown.map(link => el('a', { href: link.url.href, target: '_blank', rel: 'sponsored noopener' },
+        link.store ? `View at ${link.store}` : 'View item'))
+      : [el('span', { textContent: 'Link coming soon' })]));
+  };
+  const colors = (p.colors || []).map(c => typeof c === 'string' ? { name: c } : c);
+  showLinks(colors[0]);
 
   return el('li', { className: 'item' }, pic,
     el('h2', { textContent: p.name }),
-    priceLine(p, url),
+    priceLine(p, links),
     p.note && el('p', { textContent: p.note }),
+    colorLine(colors, showLinks),
     buy);
 }
 
@@ -77,7 +117,7 @@ function render() {
   const words = state.q.toLowerCase().split(/\s+/).filter(Boolean);
   const shown = items.filter(p =>
     (!state.cats.size || p.categories.some(c => state.cats.has(c))) &&
-    words.every(w => [p.name, p.note, p.store, ...p.categories].join(' ').toLowerCase().includes(w))
+    words.every(w => [p.name, p.note, p.store, ...(p.links || []).map(l => l.store), ...p.categories].join(' ').toLowerCase().includes(w))
   ).sort(SORTS[state.sort]);
 
   $('grid').replaceChildren(...shown.map(card));
@@ -121,8 +161,8 @@ async function start() {
   categories = [...new Set(items.flatMap(p => p.categories))].sort((a, b) => a.localeCompare(b));
   $('filters').append(filterButton('All', '', items.length),
     ...categories.map(c => filterButton(c, c, items.filter(p => p.categories.includes(c)).length)));
-  $('amazon').hidden = !items.some(p => isAmazon(webUrl(p.url)));
-  $('price-note').hidden = !items.some(p => hasPrice(p) && !isAmazon(webUrl(p.url)));
+  $('amazon').hidden = !items.some(p => onAmazon(linksOf(p)));
+  $('price-note').hidden = !items.some(p => hasPrice(p) && !onAmazon(linksOf(p)));
   $('examples').hidden = !items.some(p => p.example);
 
   // Price sorting only makes sense once some items have prices.

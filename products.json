@@ -124,7 +124,14 @@
     "url": "",
     "added": "2026-12-22",
     "note": "Rain jacket.",
-    "image": "images/jacket.svg"
+    "image": "images/jacket.svg",
+    "colors": [
+      "Black",
+      "Glacial Blue",
+      "Canopy Green",
+      "Autumn Orange",
+      "Deer Brown"
+    ]
   },
   {
     "name": "Helly Hansen Daybreaker half-zip fleece, men's",
@@ -205,7 +212,11 @@
     "url": "",
     "added": "2026-12-22",
     "note": "Sold as a pair.",
-    "image": "images/poles.svg"
+    "image": "images/poles.svg",
+    "colors": [
+      "Waters Edge/Army Cot Green",
+      "Smoked Paprika"
+    ]
   },
   {
     "name": "PETZL Summit Evo ice axe",
@@ -213,10 +224,91 @@
       "Climbing",
       "Cold weather"
     ],
-    "store": "REI",
+    "store": "Amazon",
     "url": "",
     "added": "2026-12-22",
     "note": "Ice axe for mountaineering.",
     "image": "images/ice-axe.svg"
+  },
+  {
+    "name": "Injinji Liner Crew wool toe socks",
+    "categories": [
+      "Clothing",
+      "Cold weather"
+    ],
+    "store": "Amazon",
+    "url": "",
+    "added": "2026-12-24",
+    "note": "Thin merino toe socks to wear under a thicker pair.",
+    "image": "images/toe-socks.svg"
+  },
+  {
+    "name": "REI Co-op Sahara Shade Hoodie, men's",
+    "categories": [
+      "Clothing"
+    ],
+    "store": "REI",
+    "url": "",
+    "added": "2026-12-24",
+    "note": "Lightweight hooded sun shirt.",
+    "image": "images/sun-hoodie.svg",
+    "colors": [
+      "Olive Ridge Heather",
+      "Black Heather",
+      "Saragasso Sea",
+      "Deep Marine Heather"
+    ]
+  },
+  {
+    "name": "REI Co-op Trailmade pants, men's",
+    "categories": [
+      "Clothing"
+    ],
+    "store": "REI",
+    "url": "",
+    "added": "2026-12-24",
+    "note": "Hiking pants.",
+    "image": "images/trail-pants.svg",
+    "colors": [
+      "Stratus Gray",
+      "Blue Nights",
+      "Black",
+      "Mushroom Taupe"
+    ]
+  },
+  {
+    "name": "Patagonia Ascensionist Pack 55L",
+    "categories": [
+      "Hiking gear",
+      "Climbing"
+    ],
+    "store": "REI",
+    "url": "",
+    "added": "2026-12-24",
+    "note": "55-liter climbing pack.",
+    "image": "images/alpine-pack.svg"
+  },
+  {
+    "name": "Anker Zolo power bank, 20,000 mAh",
+    "categories": [
+      "Hiking gear"
+    ],
+    "store": "REI",
+    "url": "",
+    "added": "2026-12-24",
+    "note": "22.5W charging with a built-in USB-C cable.",
+    "image": "images/power-bank.svg"
+  },
+  {
+    "name": "The North Face Reversible Mount Chimborazo Hoodie, boys'",
+    "categories": [
+      "Clothing",
+      "Cold weather"
+    ],
+    "store": "Amazon",
+    "url": "",
+    "added": "2026-12-24",
+    "note": "Reversible insulated jacket, sold in boys' sizes.",
+    "image": "images/insulated-jacket.svg"
   }
 ]
