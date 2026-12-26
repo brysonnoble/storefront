@@ -380,5 +380,17 @@
     "added": "2026-12-24",
     "note": "22.5W charging with a built-in USB-C cable.",
     "image": "images/power-bank.svg"
+  },
+  {
+    "name": "La Sportiva Trango Alpine GTX boots, men's",
+    "categories": [
+      "Climbing",
+      "Cold weather"
+    ],
+    "store": "Amazon",
+    "url": "https://link.amazon/B0hNGC4BK",
+    "added": "2026-12-25",
+    "note": "Waterproof mountaineering boots.",
+    "image": "images/boots.svg"
   }
 ]
